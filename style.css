@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(160deg, #009b3a, #002776);
+  color: #fff;
+  min-height: 100vh;
+}
+.app { max-width: 720px; margin: auto; padding: 18px; }
+header { text-align: center; padding: 25px 10px; }
+.flag { font-size: 64px; }
+h1 { margin: 10px 0; font-size: 30px; letter-spacing: 1px; }
+header p { color: #ffdf00; font-weight: bold; }
+.card {
+  background: rgba(255,255,255,.96);
+  color: #123;
+  border-radius: 18px;
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 22px rgba(0,0,0,.25);
+}
+h2 { margin-top: 0; color: #002776; }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  font-size: 16px;
+}
+textarea { height: 210px; resize: vertical; }
+.jogo {
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 12px;
+  margin: 12px 0;
+  background: #f7f7f7;
+}
+.times { display: grid; grid-template-columns: 1fr 70px 70px 1fr; gap: 8px; align-items: center; }
+.times input { text-align: center; }
+.btn {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 12px;
+  background: #ffdf00;
+  color: #002776;
+  font-weight: bold;
+  font-size: 17px;
+  cursor: pointer;
+}
+.btn.secondary { background: #002776; color: #fff; }
+.btn.whatsapp { background: #25d366; color: #fff; }
+.small p { margin-bottom: 4px; }
+@media (max-width: 520px) {
+  h1 { font-size: 24px; }
+  .times { grid-template-columns: 1fr 55px 55px 1fr; gap: 5px; }
+  input, textarea { font-size: 15px; }
+}

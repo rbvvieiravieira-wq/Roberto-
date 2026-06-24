@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOLÃO DO PESSOAL DI IGREJA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="flag">🇧🇷</div>
+      <h1>BOLÃO DO PESSOAL DI IGREJA</h1>
+      <p>Premiação somente para quem acertar o placar.</p>
+    </header>
+
+    <section class="card">
+      <h2>Dados do participante</h2>
+      <label>Nome</label>
+      <input id="nome" type="text" placeholder="Digite seu nome" />
+      <label>Valor da aposta</label>
+      <input id="valor" type="text" placeholder="Ex: R$ 10,00" />
+    </section>
+
+    <section class="card">
+      <h2>Palpites dos jogos</h2>
+      <div id="jogos"></div>
+      <button onclick="adicionarJogo()" class="btn secondary">+ Adicionar jogo</button>
+    </section>
+
+    <section class="card">
+      <h2>Resumo</h2>
+      <textarea id="resumo" readonly placeholder="Seu resumo aparecerá aqui"></textarea>
+      <button onclick="gerarResumo()" class="btn">Gerar resumo</button>
+      <button onclick="compartilharWhatsApp()" class="btn whatsapp">Enviar pelo WhatsApp</button>
+    </section>
+
+    <section class="card small">
+      <h2>Regras</h2>
+      <p>Ganha somente quem acertar o placar exato do jogo.</p>
+      <p>Em caso de empate entre participantes, a organização decide o critério de desempate.</p>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
